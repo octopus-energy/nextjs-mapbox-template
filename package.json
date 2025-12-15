@@ -11,7 +11,7 @@
   "dependencies": {
     "@krakentech/coral": "^22.5.0",
     "mapbox-gl": "^2.0.0",
-    "next": "15.1.3",
+    "next": "15.4.10",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-map-gl": "^7.1.8",
